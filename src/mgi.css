@@ -81,7 +81,7 @@ body.C #home > .A .pinfo .links a {
   text-align: Center;
 }
 
-.btn.next, .btn.submit, #gameList .games .game .btn, #home-download .btns .play {
+.btn.next, .btn.submit, #home-download .btns .play {
   background-size: 100% 100%;
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
@@ -2341,44 +2341,6 @@ var {
   color: #FFFFFF;
 }
 
-#gameList .games .game .btn {
-  line-height: 32px;
-  font-family: Montserrat, "Segoe UI", sans-serif;
-  font-weight: 700;
-  font-size: 12px;
-}
-
-#gameList .games.have-demo .game .btn {
-  -webkit-tap-highlight-color: transparent;
-  appearance: none;
-  box-sizing: border-box;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  float: left;
-  width: calc(50% - 4px);
-  min-height: 26px;
-  margin: 6px 0 0;
-  padding: 0 8px;
-  border: 2px solid transparent;
-  border-radius: 999px;
-  background: radial-gradient(140% 120% at 50% 0%, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 62%) padding-box, linear-gradient(180deg, #3D0251 0%, #200236 100%) padding-box, linear-gradient(135deg, #CB3FFF 0%, #EF00FF 52%, #5105A3 100%) border-box;
-  color: #FFFFFF;
-  text-align: center;
-  line-height: 26px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 900;
-  font-size: 11px;
-  letter-spacing: 0.4px;
-  text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  text-decoration: none;
-  cursor: pointer;
-  user-select: none;
-}
-
 #gameList .games.have-demo .game .btn.demo {
   margin-right: 8px;
 }
@@ -2983,33 +2945,6 @@ body .light-theme .current {
 
 #user-report .report-container h2 {
   text-transform: none;
-}
-
-#gameList .games .game .btn {
-  -webkit-tap-highlight-color: transparent;
-  appearance: none;
-  box-sizing: border-box;
-  display: block;
-  width: 92%;
-  min-height: 22px;
-  margin: 10px auto 0;
-  padding: 0 12px;
-  border: 2px solid transparent;
-  border-radius: 999px;
-  background: radial-gradient(140% 120% at 50% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 62%) padding-box,linear-gradient(180deg,#3D0251,#200236) padding-box,linear-gradient(135deg,#CB3FFF 0%,#EF00FF 52%,#5105A3 100%) border-box;
-  color: #fff;
-  text-align: center;
-  text-decoration: none;
-  font-family: Montserrat, "Segoe UI", sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0;
-  text-transform: none;
-  text-shadow: none;
-  box-shadow: 0 10px 20px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.1) inset,0 0 16px rgba(239,0,255,.18);
-  cursor: pointer;
-  user-select: none;
 }
 
 #history .tabs {
