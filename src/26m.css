@@ -628,39 +628,37 @@ body .light-theme .current {
 
 #home .game-banners {
   width: 100%;
-  overflow: auto;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  overflow-x: scroll;
+  overflow-y: auto;
   white-space: nowrap;
+  touch-action: pan-x;
+  cursor: grab;
+  scrollbar-width: none;
+}
+
+#home .game-banners::-webkit-scrollbar {
+  width: 0;
+  height: 0;
 }
 
 #home .game-banner {
   margin: 0 8px 0 0;
   border-radius: 8px;
   cursor: pointer;
-  width: calc(38% - 0px);
-  display: inline-block;
-  animation: slide 20s infinite;
-}
-
-@keyframes slide {
-  0% {
-    transform: translateX(0%);
-  }
-
-  25% {
-    transform: translateX(-100%);
-  }
-
-  50% {
-    transform: translateX(-150%);
-  }
-
-  75% {
-    transform: translateX(-165%);
-  }
-
-  100% {
-    transform: translateX(0%);
-  }
+  width: 100px;
+  height: 100px;
+  flex: 0 0 100px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  vertical-align: top;
+  animation: none;
+  transform: none;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 #home .game-banners.swiper-wrapper {
@@ -674,6 +672,12 @@ body .light-theme .current {
 
 #home .game-banner.swiper-slide {
   margin: 0;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center;
+  animation: none;
+  transform: none;
 }
 
 #gameList.BNG .games .game[data-code="770"] {
