@@ -602,7 +602,7 @@ body .light-theme .current {
 
 #leaderboard .dates .date.selected, #leaderboard .keys .key.selected {
   background: #DEAF1B;
-  color: black;
+  color: #832E00;
   font-weight: 700;
 }
 
@@ -8912,4 +8912,102 @@ body.C #promotion-popup .btn.claim,body.C #promotion-popup a.btn.claim,body.C #p
   margin:0;
   padding:0;
   font-style:normal;
+}
+
+#leaderboard {
+  --lb-gold: #DEAF1B;
+  --lb-gold-hi: #FCF380;
+  --lb-brown: #832E00;
+  --lb-red: #6B0103;
+  --lb-deep: #2D0000;
+  --lb-ink: #2F0000;
+  --lb-line: rgba(222, 175, 27, 0.28);
+}
+
+#leaderboard .t1 {
+  color: #FCF380;
+  border-bottom-color: #DEAF1B;
+}
+
+#leaderboard .dates .date,
+#leaderboard .keys .key {
+  float: left;
+  line-height: 1;
+  padding: 8px 14px;
+  margin: 8px 8px 0 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #FCF380;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid #DEAF1B;
+  background: linear-gradient(180deg, #6B0103, #2D0000);
+  box-shadow: none;
+}
+
+#leaderboard .dates .date.selected,
+#leaderboard .keys .key.selected {
+  color: #832E00;
+  border-color: #C7920A;
+  background: linear-gradient(180deg, #fff6cf 0%, #FCF380 48%, #DEAF1B 100%);
+  text-shadow: none;
+}
+
+#leaderboard .note {
+  text-transform: none;
+  margin-top: 10px;
+  color: #FCF380;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#leaderboard table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid #DEAF1B;
+  background: #2D0000;
+}
+
+#leaderboard table thead td {
+  background: linear-gradient(180deg, #6B0103, #2D0000);
+  color: #FCF380;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 8px;
+  border: 0;
+  border-bottom: 1px solid #DEAF1B;
+}
+
+#leaderboard table td {
+  padding: 7px 8px;
+  border: 0;
+  border-bottom: 1px solid rgba(222, 175, 27, 0.22);
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#leaderboard table tbody tr:nth-child(even) td {
+  background: rgba(222, 175, 27, 0.08);
+}
+
+#leaderboard table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#leaderboard table thead td:first-child,
+#leaderboard table tbody td:first-child {
+  text-align: center;
+}
+
+#leaderboard table tbody td:nth-child(5) {
+  color: #FCF380;
+  font-weight: 700;
 }
