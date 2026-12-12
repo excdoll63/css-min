@@ -151,12 +151,13 @@ body.C #home > .A .pinfo .links a {
 body.C #marquee {
     font-size: 12px;
     padding: 5px;
-    color: #832E00;
+    color: #832E00 !important;
     letter-spacing: .5px;
     height: 20px;
     font-family: "Montserrat", sans-serif;
     font-weight: 700;
-    background: #DEAF1B;
+    background-color: #DEAF1B !important;
+    background-image: linear-gradient(180deg, #fff6cf 0%, #fce58e 18%, #fcf380 48%, #deaf1b 100%) !important;
 }
 
 a.btn.login {
