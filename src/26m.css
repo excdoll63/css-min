@@ -1631,7 +1631,7 @@ var {
   filter: blur(18px);
   transform: scale(1);
   z-index: -1;
-  animation: mgiReferBreathe 2.8s ease-in-out infinite;
+  animation: m26ReferBreathe 2.8s ease-in-out infinite;
 }
 
 #home-refer .refer::after {
@@ -1701,7 +1701,7 @@ var {
   left: 125%;
 }
 
-@keyframes mgiReferBreathe {
+@keyframes m26ReferBreathe {
   0%, 100% {
     opacity: 0.35;
     transform: scale(1);
@@ -3248,13 +3248,13 @@ input, textarea, select {
 }
 
 :root {
-  --mgi-white: #ffffff;
-  --mgi-lilac: #FCF380;
-  --mgi-magenta: #DEAF1B;
-  --mgi-violet: #832E00;
-  --mgi-deep: #6B0103;
-  --mgi-ink: #2D0000;
-  --mgi-graphite: #2F0000;
+  --m26-white: #ffffff;
+  --m26-lilac: #FCF380;
+  --m26-magenta: #DEAF1B;
+  --m26-violet: #832E00;
+  --m26-deep: #6B0103;
+  --m26-ink: #2D0000;
+  --m26-graphite: #2F0000;
 }
 
 div:where(.swal2-icon).swal2-success .swal2-success-ring {
@@ -3266,14 +3266,14 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  animation: mgiSuccessRing 2.4s ease-in-out infinite;
+  animation: m26SuccessRing 2.4s ease-in-out infinite;
 }
 
 #changeBank {
-  --mgi-card: rgba(45, 0, 0, 0.82);
-  --mgi-line: rgba(222, 175, 27, 0.28);
-  --mgi-glow: rgba(222, 175, 27, 0.22);
-  --mgi-shadow: rgba(0, 0, 0, 0.55);
+  --m26-card: rgba(45, 0, 0, 0.82);
+  --m26-line: rgba(222, 175, 27, 0.28);
+  --m26-glow: rgba(222, 175, 27, 0.22);
+  --m26-shadow: rgba(0, 0, 0, 0.55);
 }
 
 #changeBank .t1 {
@@ -3284,7 +3284,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: var(--mgi-white);
+  color: var(--m26-white);
   font-size: 18px;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -3294,15 +3294,15 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   overflow: hidden;
   border-radius: 14px;
   border: 2px solid transparent;
-  background: radial-gradient(120% 120% at 50% 0%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 58%) padding-box, linear-gradient(180deg, var(--mgi-ink) 0%, var(--mgi-deep) 55%, var(--mgi-ink) 100%) padding-box, linear-gradient(135deg, var(--mgi-white) 0%, var(--mgi-lilac) 28%, var(--mgi-magenta) 58%, var(--mgi-violet) 100%) border-box;
-  box-shadow: 0 16px 34px var(--mgi-shadow), 0 0 0 1px rgba(255, 255, 255, 0.06) inset, 0 0 26px rgba(222, 175, 27, 0.18), 0 0 44px rgba(45, 0, 0, 0.22);
+  background: radial-gradient(120% 120% at 50% 0%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 58%) padding-box, linear-gradient(180deg, var(--m26-ink) 0%, var(--m26-deep) 55%, var(--m26-ink) 100%) padding-box, linear-gradient(135deg, var(--m26-white) 0%, var(--m26-lilac) 28%, var(--m26-magenta) 58%, var(--m26-violet) 100%) border-box;
+  box-shadow: 0 16px 34px var(--m26-shadow), 0 0 0 1px rgba(255, 255, 255, 0.06) inset, 0 0 26px rgba(222, 175, 27, 0.18), 0 0 44px rgba(45, 0, 0, 0.22);
   text-shadow: 0 1px 0 rgba(0, 0, 0, 0.55), 0 0 18px rgba(222, 175, 27, 0.22);
   -webkit-tap-highlight-color: transparent;
   user-select: none;
   transform: translateZ(0);
   will-change: transform, filter;
   transition: transform 180ms ease, filter 180ms ease;
-  animation: mgiTitleGlow 3.2s ease-in-out infinite;
+  animation: m26TitleGlow 3.2s ease-in-out infinite;
 }
 
 @supports ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
@@ -3342,7 +3342,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
   #changeBank .t1:hover::after {
     opacity: 1;
-    animation: mgiShine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    animation: m26Shine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 }
 
@@ -3353,12 +3353,12 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
 #changeBank .t1:active::after {
   opacity: 1;
-  animation: mgiShine 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  animation: m26Shine 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 #changeBank .t2 {
   margin: 10px 12px 0;
-  color: var(--mgi-magenta);
+  color: var(--m26-magenta);
   font-size: 14px;
   font-weight: 700;
   line-height: 1.35;
@@ -3394,9 +3394,9 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   width: 100%;
   box-sizing: border-box;
   border-radius: 12px;
-  border: 1px solid var(--mgi-line);
-  background: var(--mgi-card);
-  color: var(--mgi-white);
+  border: 1px solid var(--m26-line);
+  background: var(--m26-card);
+  color: var(--m26-white);
   padding: 12px 12px;
   font-size: 16px;
   line-height: 1.2;
@@ -3419,13 +3419,13 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
 #changeBank .note {
   margin: 12px 12px 0;
-  color: var(--mgi-magenta);
+  color: var(--m26-magenta);
   font-size: 13px;
   font-weight: 900;
   letter-spacing: 0.02em;
   text-transform: none;
   text-shadow: 0 0 14px rgba(222, 175, 27, 0.24), 0 1px 0 rgba(0, 0, 0, 0.55);
-  animation: mgiNoteBlink 1.35s ease-in-out infinite;
+  animation: m26NoteBlink 1.35s ease-in-out infinite;
 }
 
 #changeBank .btn, #changeBank a.btn, #changeBank button.btn {
@@ -3487,7 +3487,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
   #changeBank .btn:hover::after {
     opacity: 1;
-    animation: mgiShine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    animation: m26Shine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 }
 
@@ -3498,10 +3498,10 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
 #changeBank .btn:active::after {
   opacity: 1;
-  animation: mgiShine 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  animation: m26Shine 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-@keyframes mgiShine {
+@keyframes m26Shine {
   from {
     left: -90%;
   }
@@ -3511,7 +3511,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   }
 }
 
-@keyframes mgiTitleGlow {
+@keyframes m26TitleGlow {
   0%, 100% {
     box-shadow: 0 16px 34px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06) inset, 0 0 22px rgba(222, 175, 27, 0.15), 0 0 34px rgba(45, 0, 0, 0.18);
   }
@@ -3521,7 +3521,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   }
 }
 
-@keyframes mgiNoteBlink {
+@keyframes m26NoteBlink {
   0%, 100% {
     opacity: 0.78;
     text-shadow: 0 0 10px rgba(222, 175, 27, 0.16), 0 1px 0 rgba(0, 0, 0, 0.55);
@@ -3533,7 +3533,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   }
 }
 
-@keyframes mgiSuccessRing {
+@keyframes m26SuccessRing {
   0%, 100% {
     transform: scale(1);
     opacity: 0.92;
@@ -3609,7 +3609,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
 
   #amopayramp .fabtn:hover::after, #amopay .fabtn:hover::after, #direpay .fabtn:hover::after, #fpay .fabtn:hover::after, #gggpay .fabtn:hover::after {
     opacity: 1;
-    animation: mgiFabtnShine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    animation: m26FabtnShine 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 }
 
@@ -3626,7 +3626,7 @@ div:where(.swal2-icon).swal2-success .swal2-success-ring {
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.14) inset, 0 0 24px rgba(222, 175, 27, 0.22);
 }
 
-@keyframes mgiFabtnShine {
+@keyframes m26FabtnShine {
   from {
     left: -70%;
   }
@@ -3769,7 +3769,7 @@ input[readonly], textarea[readonly] {
 
 #home-lucky .btn {
   isolation: isolate;
-  animation: mgiLuckyBtnGlow 3.2s ease-in-out infinite;
+  animation: m26LuckyBtnGlow 3.2s ease-in-out infinite;
 }
 
 #home-lucky .btn.more {
@@ -3796,7 +3796,7 @@ input[readonly], textarea[readonly] {
   opacity: 0;
   transform: translateX(-160%) rotate(25deg);
   background: radial-gradient(140% 90% at 50% 0%, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0) 58%) padding-box, linear-gradient(180deg, #FFF6CF 0%, #FCE58E 18%, #FCF380 45%, #DEAF1B 72%, #C7920A 100%) padding-box, linear-gradient(135deg, #FFFFFF 0%, #FCF380 28%, #DEAF1B 58%, #832E00 100%) border-box;
-  animation: mgiLuckySweep 3.1s cubic-bezier(.2,.7,.2,1) infinite;
+  animation: m26LuckySweep 3.1s cubic-bezier(.2,.7,.2,1) infinite;
 }
 
 @media (hover: hover) {
@@ -3822,7 +3822,7 @@ input[readonly], textarea[readonly] {
   opacity: 1;
 }
 
-@keyframes mgiLuckyBtnGlow {
+@keyframes m26LuckyBtnGlow {
   0%, 100% {
     box-shadow: 0 10px 22px rgba(25,25,25,.45), 0 0 0 1px rgba(255,255,255,.10) inset, 0 0 18px rgba(222, 175, 27,.18);
     filter: saturate(1);
@@ -3834,7 +3834,7 @@ input[readonly], textarea[readonly] {
   }
 }
 
-@keyframes mgiLuckySweep {
+@keyframes m26LuckySweep {
   0% {
     transform: translateX(-160%) rotate(25deg);
     opacity: 0;
@@ -3865,7 +3865,7 @@ input[readonly], textarea[readonly] {
   }
 }
 
-@keyframes mgiSaberSweep {
+@keyframes m26SaberSweep {
   from {
     left: -85%;
   }
@@ -3875,7 +3875,7 @@ input[readonly], textarea[readonly] {
   }
 }
 
-@keyframes mgiReferBreath {
+@keyframes m26ReferBreath {
   0%, 100% {
     transform: translateZ(0) scale(1);
     filter: brightness(1) saturate(1);
@@ -3919,19 +3919,19 @@ input[readonly], textarea[readonly] {
 
   #home-lucky .btn:hover::after, #home-lucky a.btn:hover::after, #home-lucky button.btn:hover::after {
     opacity: 1;
-    animation: mgiSaberSweep 900ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 900ms cubic-bezier(.2,.7,.2,1);
   }
 
   #home-lucky .btn:active::after, #home-lucky a.btn:active::after, #home-lucky button.btn:active::after {
     opacity: 1;
-    animation: mgiSaberSweep 700ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 700ms cubic-bezier(.2,.7,.2,1);
   }
 }
 
 @media (hover: none) {
   #home-lucky .btn::after, #home-lucky a.btn::after, #home-lucky button.btn::after {
     opacity: .55;
-    animation: mgiSaberSweep 2.9s cubic-bezier(.2,.7,.2,1) infinite;
+    animation: m26SaberSweep 2.9s cubic-bezier(.2,.7,.2,1) infinite;
   }
 
   #home-lucky .btn.more::after, #home-lucky a.btn.more::after, #home-lucky button.btn.more::after {
@@ -3970,7 +3970,7 @@ input[readonly], textarea[readonly] {
 
 @media (prefers-reduced-motion: no-preference) {
   #home-refer .refer, #home-refer a.refer, #home-refer .btn.refer, #home-refer a.btn.refer {
-    animation: mgiReferBreath 2.8s ease-in-out infinite;
+    animation: m26ReferBreath 2.8s ease-in-out infinite;
   }
 }
 
@@ -3982,19 +3982,19 @@ input[readonly], textarea[readonly] {
 
   #home-refer .btn.downline:hover::after, #home-refer .copy:hover::after, #home-refer .btn.more:hover::after, #home-refer a.btn.downline:hover::after, #home-refer a.copy:hover::after, #home-refer a.btn.more:hover::after {
     opacity: 1;
-    animation: mgiSaberSweep 900ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 900ms cubic-bezier(.2,.7,.2,1);
   }
 
   #home-refer .btn.downline:active::after, #home-refer .copy:active::after, #home-refer .btn.more:active::after, #home-refer a.btn.downline:active::after, #home-refer a.copy:active::after, #home-refer a.btn.more:active::after {
     opacity: 1;
-    animation: mgiSaberSweep 700ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 700ms cubic-bezier(.2,.7,.2,1);
   }
 }
 
 @media (hover: none) {
   #home-refer .btn.downline::after, #home-refer .copy::after, #home-refer .btn.more::after, #home-refer a.btn.downline::after, #home-refer a.copy::after, #home-refer a.btn.more::after {
     opacity: .55;
-    animation: mgiSaberSweep 3.0s cubic-bezier(.2,.7,.2,1) infinite;
+    animation: m26SaberSweep 3.0s cubic-bezier(.2,.7,.2,1) infinite;
   }
 
   #home-refer .btn.downline::after, #home-refer a.btn.downline::after {
@@ -4029,7 +4029,7 @@ input[readonly], textarea[readonly] {
   overflow: hidden;
   background: radial-gradient(140% 120% at 50% 0%, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 58%) padding-box, radial-gradient(85% 120% at 18% 18%, rgba(252, 243, 128,.16) 0%, rgba(252, 243, 128,0) 62%) padding-box, linear-gradient(180deg,#2F0000 0%,#2D0000 42%,#6B0103 100%) padding-box, linear-gradient(135deg,#FFFFFF 0%,#FCF380 38%,#2D0000 86%) border-box !important;
   box-shadow: 0 18px 40px rgba(25,25,25,.55), 0 0 0 1px rgba(255,255,255,.10) inset, 0 0 34px rgba(45, 0, 0,.22), 0 0 22px rgba(252, 243, 128,.14);
-  animation: mgiReferPulse 2.8s ease-in-out infinite;
+  animation: m26ReferPulse 2.8s ease-in-out infinite;
   transform-origin: 50% 55%;
 }
 
@@ -4053,10 +4053,10 @@ input[readonly], textarea[readonly] {
   background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.70) 50%, rgba(255,255,255,0) 100%);
   opacity: 0;
   pointer-events: none;
-  animation: mgiReferSaber 3.2s ease-in-out infinite;
+  animation: m26ReferSaber 3.2s ease-in-out infinite;
 }
 
-@keyframes mgiReferPulse {
+@keyframes m26ReferPulse {
   0%,100% {
     transform: scale(1);
     filter: brightness(1) saturate(1);
@@ -4068,7 +4068,7 @@ input[readonly], textarea[readonly] {
   }
 }
 
-@keyframes mgiReferSaber {
+@keyframes m26ReferSaber {
   0% {
     left: -70%;
     opacity: 0;
@@ -4143,15 +4143,15 @@ input[readonly], textarea[readonly] {
 
 #amopayramp .fabtn:active::before, #amopay .fabtn:active::before, #direpay .fabtn:active::before, #fpay .fabtn:active::before, #gggpay .fabtn:active::before {
   opacity: 1;
-  animation: mgiFabtnPulse 520ms cubic-bezier(.2, .8, .2, 1);
+  animation: m26FabtnPulse 520ms cubic-bezier(.2, .8, .2, 1);
 }
 
 #amopayramp .fabtn:active::after, #amopay .fabtn:active::after, #direpay .fabtn:active::after, #fpay .fabtn:active::after, #gggpay .fabtn:active::after {
   opacity: 1;
-  animation: mgiFabtnSaber 520ms cubic-bezier(.2, .7, .2, 1);
+  animation: m26FabtnSaber 520ms cubic-bezier(.2, .7, .2, 1);
 }
 
-@keyframes mgiFabtnPulse {
+@keyframes m26FabtnPulse {
   0% {
     transform: scale(.78);
     opacity: 0;
@@ -4167,7 +4167,7 @@ input[readonly], textarea[readonly] {
   }
 }
 
-@keyframes mgiFabtnSaber {
+@keyframes m26FabtnSaber {
   0% {
     left: -120%;
   }
@@ -4203,7 +4203,7 @@ input[readonly], textarea[readonly] {
   background: radial-gradient(140% 90% at 50% 0%, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0) 58%) padding-box, linear-gradient(180deg, #FFF6CF 0%, #FCE58E 18%, #FCF380 45%, #DEAF1B 72%, #C7920A 100%) padding-box, linear-gradient(135deg, #FFFFFF 0%, #FCF380 28%, #DEAF1B 58%, #832E00 100%) border-box;
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.14) inset, 0 0 24px rgba(222, 175, 27, 0.22);
   filter: saturate(1.10) brightness(1.05);
-  animation: mgiFabtnBreath 3.1s ease-in-out infinite;
+  animation: m26FabtnBreath 3.1s ease-in-out infinite;
 }
 
 #deposit .fabtn.selected::after {
@@ -4220,7 +4220,7 @@ input[readonly], textarea[readonly] {
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.14) inset, 0 0 24px rgba(222, 175, 27, 0.22);
 }
 
-@keyframes mgiFabtnBreath {
+@keyframes m26FabtnBreath {
   0%, 100% {
     box-shadow: 0 18px 36px rgba(0,0,0,.70), 0 0 0 1px rgba(255,255,255,.12) inset, 0 0 22px rgba(252, 243, 128,.18), 0 0 40px rgba(45, 0, 0,.18);
   }
@@ -4751,7 +4751,7 @@ body.C #footer>a[href="#home"]:hover::before,
 body.C #footer>a[href="#home"]:focus-visible::before,
 body.C #footer>a[href="#home"].selected::before{
   opacity:1;
-  animation:mgiFabSpin 2.6s linear infinite;
+  animation:m26FabSpin 2.6s linear infinite;
 }
 
 body.C #footer>a[href="#home"]:hover::after,
@@ -4771,14 +4771,14 @@ body.C #footer>a[href="#home"]:active{
 
 body.C #footer>a[href="#home"]:active::before{
   opacity:1;
-  animation:mgiFabSpin 1.2s linear infinite;
+  animation:m26FabSpin 1.2s linear infinite;
 }
 
 body.C #footer>a[href="#home"]:active::after{
   opacity:.7;
 }
 
-@keyframes mgiFabSpin{
+@keyframes m26FabSpin{
   from{transform:rotate(0deg);}
   to{transform:rotate(360deg);}
 }
@@ -5389,7 +5389,7 @@ body.C #home-refer a.refer::after {
   body.C #home-refer a.copy:hover::after,
   body.C #home-refer button.copy:hover::after {
     opacity: 1;
-    animation: mgiSaberSweep 900ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 900ms cubic-bezier(.2,.7,.2,1);
   }
 
   body.C #home-refer .btn:active,
@@ -5409,7 +5409,7 @@ body.C #home-refer a.refer::after {
   body.C #home-refer a.copy:active::after,
   body.C #home-refer button.copy:active::after {
     opacity: 1;
-    animation: mgiSaberSweep 700ms cubic-bezier(.2,.7,.2,1);
+    animation: m26SaberSweep 700ms cubic-bezier(.2,.7,.2,1);
   }
 }
 
@@ -5421,7 +5421,7 @@ body.C #home-refer a.refer::after {
   body.C #home-refer a.copy::after,
   body.C #home-refer button.copy::after {
     opacity: .55;
-    animation: mgiSaberSweep 3.1s cubic-bezier(.2,.7,.2,1) infinite;
+    animation: m26SaberSweep 3.1s cubic-bezier(.2,.7,.2,1) infinite;
   }
 
   body.C #home-refer .btn.refer::after,
