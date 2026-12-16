@@ -8796,6 +8796,25 @@ body.C .swal2-popup .swal2-styled.swal2-confirm{
   transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
 }
 
+body.C .swal2-popup .swal2-confirm.swal2-styled,
+body.C .swal2-popup .swal2-styled.swal2-confirm{
+  box-sizing:border-box !important;
+  flex:0 0 150px !important;
+  width:150px !important;
+  min-width:150px !important;
+  max-width:150px !important;
+  height:40px !important;
+  min-height:40px !important;
+  max-height:40px !important;
+  padding:0 8px !important;
+  border-radius:14px !important;
+  font-size:14px !important;
+  font-weight:900 !important;
+  letter-spacing:.4px !important;
+  line-height:1 !important;
+  gap:0 !important;
+}
+
 body.C #content #history-transaction table .btn.report.danger,
 body.C #content #history-transaction table a.btn.report.danger,
 body.C #content #history-transaction table button.btn.report.danger,
