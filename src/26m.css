@@ -730,9 +730,7 @@ body .light-theme .current {
 }
 
 #promotion .packet-group {
-  box-shadow: 0px 0px 3px #DEAF1B;
   margin: 4% 10px;
-  border-radius: 20px;
 }
 
 #home-balance .vc-note .range-out {
