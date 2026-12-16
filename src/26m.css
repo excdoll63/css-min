@@ -1060,8 +1060,16 @@ body .light-theme .current {
   border: 1px solid #DEAF1B;
   background: linear-gradient(180deg, #2D0000 0%, #6B0103 100%);
   font-size: 15px;
-  color: #FFFFFF;
-  border-radius: 0;
+  color: #FCF380;
+  border-radius: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+
+#gameList #searchBar::placeholder,
+#gameList #searchBar::-webkit-input-placeholder {
+  color: #FCF380;
+  opacity: .85;
   font-family: "Montserrat", sans-serif;
   font-weight: 600;
 }
@@ -4381,14 +4389,12 @@ body.C #content{
   line-height:0;
 }
 #gameList .search-icon::before{
-  content:"🔍" !important;
-  display:flex !important;
-  align-items:center !important;
-  justify-content:center !important;
-  width:30px !important;
-  height:30px !important;
-  font-size:20px !important;
-  line-height:30px !important;
+  content:"" !important;
+  display:block !important;
+  width:18px !important;
+  height:18px !important;
+  margin:6px auto !important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23FCF380' d='M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E") center / contain no-repeat !important;
 }
 #gameList .search-icon::after{content:none !important;}
 
