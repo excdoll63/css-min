@@ -736,17 +736,17 @@ body .light-theme .current {
 #home-balance .vc-note .range-out {
   height: 12px;
   width: 180px;
-  background: #2F0000;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #2D0000;
+  border: 1px solid #832E00;
   border-radius: 10px;
   overflow: hidden;
   margin: 10px 0;
-  box-shadow: 0 0 2px rgba(255, 102, 204, 0.6);
+  box-shadow: 0 0 6px rgba(222, 175, 27, 0.45);
 }
 
 #home-balance .vc-note .range-in {
   height: 100%;
-  background: linear-gradient(90deg, #C7920A, #FFF6CF, #FFF6CF);
+  background: linear-gradient(90deg, #C7920A 0%, #DEAF1B 42%, #FCF380 78%, #fffdf4 100%);
   animation: glowmove 2s linear infinite;
 }
 
