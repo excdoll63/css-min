@@ -2186,7 +2186,7 @@ var {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: #ffffff !important;
+  color: #FCF380 !important;
   font-family: "Montserrat", sans-serif !important;
   font-weight: 900 !important;
   font-size: 15px !important;
@@ -2195,7 +2195,7 @@ var {
   line-height: 1 !important;
   text-decoration: none !important;
   text-shadow: 0 1px 0 rgba(0, 0, 0, 0.55) !important;
-  background: linear-gradient(180deg, #4b4b4b 0%, #2b2b2b 55%, #2F0000 100%) padding-box, linear-gradient(135deg, #cfcfcf 0%, #777777 42%, #3a3a3a 100%) border-box !important;
+  background: linear-gradient(180deg, #6B0103 0%, #2D0000 55%, #1a0a00 100%) padding-box, linear-gradient(135deg, #ffffff 0%, #FCF380 30%, #DEAF1B 58%, #832E00 100%) border-box !important;
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.50), 0 0 0 1px rgba(255, 255, 255, 0.10) inset, 0 0 18px rgba(255, 255, 255, 0.06) !important;
   cursor: pointer !important;
   user-select: none;
@@ -2362,7 +2362,7 @@ var {
   min-width: 120px;
   min-height: 40px;
   padding: 0 16px !important;
-  color: #ffffff !important;
+  color: #FCF380 !important;
   font-family: "Montserrat", sans-serif !important;
   font-weight: 900 !important;
   font-size: 13px !important;
@@ -2371,7 +2371,7 @@ var {
   line-height: 1 !important;
   text-decoration: none !important;
   text-shadow: 0 1px 0 rgba(0, 0, 0, 0.55) !important;
-  background: linear-gradient(180deg, #4b4b4b 0%, #2b2b2b 55%, #2F0000 100%) padding-box, linear-gradient(135deg, #bdbdbd 0%, #777777 42%, #3a3a3a 100%) border-box !important;
+  background: linear-gradient(180deg, #6B0103 0%, #2D0000 55%, #1a0a00 100%) padding-box, linear-gradient(135deg, #ffffff 0%, #FCF380 30%, #DEAF1B 58%, #832E00 100%) border-box !important;
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.50), 0 0 0 1px rgba(255, 255, 255, 0.10) inset, 0 0 22px rgba(255, 255, 255, 0.06) !important;
   cursor: pointer !important;
   user-select: none;
@@ -8710,20 +8710,20 @@ body.C #content #withdraw button.btn+button.btn,
 
 #amopay .btn.cancel,#amopay a.btn.cancel,#amopay button.btn.cancel,#amopay .btn.danger.cancel,#amopay a.btn.danger.cancel,#amopay button.btn.danger.cancel{width:100px !important;min-width:100px !important;max-width:100px !important;height:40px !important;min-height:40px !important;}
 .btn.cancel,a.btn.cancel,button.btn.cancel,.btn.danger.cancel,a.btn.danger.cancel,button.btn.danger.cancel,.btn.close,a.btn.close,button.btn.close,.close.btn,a.close.btn,button.close.btn,.close.danger,a.close.danger,button.close.danger,.btns>.btn.danger:first-child,.btns>a.btn.danger:first-child,.btns>button.btn.danger:first-child,.swal2-popup .swal2-cancel.swal2-styled,.swal2-popup .swal2-styled.swal2-cancel,#history-transaction table .btn.danger.cancel,#history-transaction table a.btn.danger.cancel,#history-transaction table button.btn.danger.cancel,body.C #user-report .close-btn,body.C #user-report .btn.close,body.C #user-report .btn.cancel,body.C #user-report .btns .btn.close,body.C #user-report .btns .btn.cancel,body.C #user-report .btns>.btn:first-child,#promotion-popup .btn.single.danger,#promotion-popup a.btn.single.danger,#promotion-popup button.btn.single.danger,#promotion-popup div.btn.single.danger{
-  background-color:var(--m26-ink) !important;
+  background-color:#2D0000 !important;
   background-image:
     radial-gradient(140% 95% at 50% 0,rgba(255,255,255,.12) 0,rgba(255,255,255,0) 62%),
-    linear-gradient(180deg,var(--m26-deep) 0,var(--m26-ink) 55%,#0b0600 100%),
-    linear-gradient(135deg,var(--m26-white) 0,var(--m26-gold-hi) 30%,var(--m26-gold) 58%,var(--m26-brown) 100%) !important;
+    linear-gradient(180deg,#6B0103 0,#2D0000 55%,#0b0600 100%),
+    linear-gradient(135deg,#ffffff 0,#FCF380 30%,#DEAF1B 58%,#832E00 100%) !important;
   background-origin:padding-box,padding-box,border-box !important;
   background-clip:padding-box,padding-box,border-box !important;
   border:2px solid transparent !important;
-  color:var(--m26-gold-hi) !important;
-  -webkit-text-fill-color:var(--m26-gold-hi) !important;
+  color:#FCF380 !important;
+  -webkit-text-fill-color:#FCF380 !important;
   text-shadow:0 1px 0 rgba(0,0,0,.55) !important;
   box-shadow:0 16px 34px rgba(0,0,0,.40),inset 0 1px 0 rgba(255,255,255,.10),0 0 20px rgba(222,175,27,.14) !important;
 }
-body.C .swal2-popup .swal2-cancel.swal2-styled,body.C .swal2-popup .swal2-styled.swal2-cancel{background-color:var(--m26-ink) !important;background-image:radial-gradient(140% 95% at 50% 0,rgba(255,255,255,.12) 0,rgba(255,255,255,0) 62%),linear-gradient(180deg,var(--m26-deep) 0,var(--m26-ink) 55%,#0b0600 100%),linear-gradient(135deg,var(--m26-white) 0,var(--m26-gold-hi) 30%,var(--m26-gold) 58%,var(--m26-brown) 100%) !important;background-origin:padding-box,padding-box,border-box !important;background-clip:padding-box,padding-box,border-box !important;border:2px solid transparent !important;color:var(--m26-gold-hi) !important;-webkit-text-fill-color:var(--m26-gold-hi) !important;text-shadow:0 1px 0 rgba(0,0,0,.55) !important;box-shadow:0 16px 34px rgba(0,0,0,.40),inset 0 1px 0 rgba(255,255,255,.10),0 0 20px rgba(222,175,27,.14) !important;}
+body.C .swal2-popup .swal2-cancel.swal2-styled,body.C .swal2-popup .swal2-styled.swal2-cancel{background-color:#2D0000 !important;background-image:radial-gradient(140% 95% at 50% 0,rgba(255,255,255,.12) 0,rgba(255,255,255,0) 62%),linear-gradient(180deg,#6B0103 0,#2D0000 55%,#0b0600 100%),linear-gradient(135deg,#ffffff 0,#FCF380 30%,#DEAF1B 58%,#832E00 100%) !important;background-origin:padding-box,padding-box,border-box !important;background-clip:padding-box,padding-box,border-box !important;border:2px solid transparent !important;color:#FCF380 !important;-webkit-text-fill-color:#FCF380 !important;text-shadow:0 1px 0 rgba(0,0,0,.55) !important;box-shadow:0 16px 34px rgba(0,0,0,.40),inset 0 1px 0 rgba(255,255,255,.10),0 0 20px rgba(222,175,27,.14) !important;}
 body.C .swal2-popup .swal2-cancel.swal2-styled::after,body.C .swal2-popup .swal2-styled.swal2-cancel::after{background:linear-gradient(90deg,rgba(252,243,128,0) 0%,rgba(252,243,128,.80) 50%,rgba(252,243,128,0) 100%) !important;mix-blend-mode:screen !important;}
 
 body.C #content .btn.submit,
