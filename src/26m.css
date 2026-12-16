@@ -6259,13 +6259,15 @@ body.C .swal2-container.swal2-noanimation {
     background: rgba(0,0,0,.72) !important;
 }
 
-body.C div:where(.swal2-icon).swal2-info {
+body.C div:where(.swal2-icon).swal2-info,
+body.C div:where(.swal2-icon).swal2-question {
     border-color: #FCF380 !important;
     color: #FCF380 !important;
     box-shadow: 0 0 18px rgba(222,175,27,.18);
 }
 
-body.C .swal2-icon.swal2-info .swal2-icon-content {
+body.C .swal2-icon.swal2-info .swal2-icon-content,
+body.C .swal2-icon.swal2-question .swal2-icon-content {
     text-shadow: 0 1px 0 rgba(45,0,0,.65);
 }
 
@@ -6749,7 +6751,8 @@ body.C div:where(.swal2-icon).swal2-success .swal2-success-fix {
   background: transparent !important;
 }
 
-body.C div:where(.swal2-icon).swal2-info {
+body.C div:where(.swal2-icon).swal2-info,
+body.C div:where(.swal2-icon).swal2-question {
     --i1: #FCF380;
     --i2: #DEAF1B;
     --i3: #832E00;
@@ -6784,7 +6787,8 @@ body.C div:where(.swal2-icon).swal2-info {
     animation: m26mInfoSweep 3.2s ease-in-out infinite, m26mInfoPulse 2.6s ease-in-out infinite;
 }
 
-body.C div:where(.swal2-icon).swal2-info .swal2-icon-content {
+body.C div:where(.swal2-icon).swal2-info .swal2-icon-content,
+body.C div:where(.swal2-icon).swal2-question .swal2-icon-content {
     color: var(--i1) !important;
     text-shadow:
         0 1px 0 rgba(255,246,207,.55),
@@ -6793,7 +6797,9 @@ body.C div:where(.swal2-icon).swal2-info .swal2-icon-content {
 }
 
 body.C div:where(.swal2-icon).swal2-info::before,
-body.C div:where(.swal2-icon).swal2-info::after {
+body.C div:where(.swal2-icon).swal2-info::after,
+body.C div:where(.swal2-icon).swal2-question::before,
+body.C div:where(.swal2-icon).swal2-question::after {
     background-color: var(--i1) !important;
     box-shadow:
         0 1px 0 rgba(255,246,207,.45),
@@ -6812,7 +6818,8 @@ body.C div:where(.swal2-icon).swal2-info::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    body.C div:where(.swal2-icon).swal2-info {
+    body.C div:where(.swal2-icon).swal2-info,
+    body.C div:where(.swal2-icon).swal2-question {
         animation: none !important;
     }
 }
