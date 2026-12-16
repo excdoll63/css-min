@@ -5117,11 +5117,11 @@ body.C #home-balance>.A .btns .btn.warning.vc-refresh {
 
     color: #832E00 !important;
     font-size: 12px !important;
-    font-weight: 800 !important;
-    letter-spacing: .6px !important;
+    font-weight: 900 !important;
+    letter-spacing: .4px !important;
     line-height: 1 !important;
     text-transform: uppercase !important;
-    text-align: center !important;
+    text-align: left !important;
 
     -webkit-font-smoothing: antialiased;
     text-rendering: geometricPrecision;
@@ -5275,6 +5275,7 @@ body.C #home-balance>.A .btns .btn .btn-text {
     flex: 1 1 auto;
     min-width: 0;
     text-align: left;
+    letter-spacing: .22px;
     color: #832E00;
     position: relative;
     z-index: 1;
