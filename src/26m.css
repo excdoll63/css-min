@@ -6853,9 +6853,10 @@ body.C #changeBank{
   --m26-glow: rgba(222, 175, 27, 0.18);
 
   width: min(420px, calc(100% - 44px)) !important;
-  margin: 54px auto 90px !important;
+  margin: 96px auto 90px !important;
   padding: 18px 18px 20px !important;
-  position: relative;
+  position: relative !important;
+  top: auto !important;
   isolation: isolate;
 
   border-radius: 22px !important;
