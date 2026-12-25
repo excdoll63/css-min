@@ -4380,6 +4380,7 @@ body.C #content{
   gap:0;
   box-sizing:border-box;
   width:100%;
+  margin-top:8px;
 }
 #gameList .m26-provider-name{
   flex:0 0 auto;
@@ -4389,7 +4390,7 @@ body.C #content{
   box-sizing:border-box;
   height:32px;
   padding:4px 12px;
-  border:1px solid #832E00;
+  border:1px solid #DEAF1B;
   border-right:0;
   border-radius:8px 0 0 8px;
   background:linear-gradient(180deg, #fffdf4 0%, #FCF380 48%, #DEAF1B 100%);
