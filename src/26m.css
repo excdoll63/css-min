@@ -4373,8 +4373,27 @@ body.C #content{
   bottom:calc(55px + env(safe-area-inset-bottom)) !important;
 }
 
-#gameList .search-wrapper{position:relative;}
-#gameList #searchBar{padding-right:44px !important;}
+#gameList .search-wrapper{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+#gameList .m26-provider-name{
+  flex:0 0 auto;
+  color:#FCF380;
+  font-family:"Montserrat",sans-serif;
+  font-size:15px;
+  font-weight:700;
+  line-height:1;
+  white-space:nowrap;
+}
+#gameList #searchBar{
+  width:auto !important;
+  flex:1 1 auto;
+  min-width:0;
+  padding-right:44px !important;
+}
 #gameList .search-icon{
   position:absolute;
   right:10px;
