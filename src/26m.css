@@ -2846,8 +2846,10 @@ var {
 }
 
 #gameList .tabs .tab {
-  flex: 1 1 calc(33.333% - 6px);
-  min-width: calc(33.333% - 6px);
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
+  height: 32px;
 }
 
 #history-transaction table,#history-bet table,#downline table {
