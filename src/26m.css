@@ -4377,7 +4377,7 @@ body.C #content{
   position:relative;
   display:flex;
   align-items:center;
-  gap:10px;
+  gap:0;
   box-sizing:border-box;
   width:100%;
 }
@@ -4390,7 +4390,8 @@ body.C #content{
   height:32px;
   padding:4px 12px;
   border:1px solid #832E00;
-  border-radius:8px;
+  border-right:0;
+  border-radius:8px 0 0 8px;
   background:linear-gradient(180deg, #fffdf4 0%, #FCF380 48%, #DEAF1B 100%);
   color:#6B0103;
   font-family:Montserrat, "Segoe UI", sans-serif;
@@ -4408,7 +4409,7 @@ body.C #content{
   height:32px !important;
   box-sizing:border-box;
   padding:0 44px 0 12px !important;
-  border-radius:8px;
+  border-radius:0 8px 8px 0;
 }
 body.C #gameList .search-icon{
   position:absolute;
