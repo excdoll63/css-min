@@ -4381,6 +4381,7 @@ body.C #content{
   box-sizing:border-box;
   width:100%;
   margin-top:8px;
+  padding:0 6px;
 }
 #gameList .m26-provider-name{
   flex:0 0 auto;
@@ -4414,7 +4415,7 @@ body.C #content{
 }
 body.C #gameList .search-icon{
   position:absolute;
-  right:8px;
+  right:14px;
   top:50%;
   transform:translateY(-50%);
   width:24px !important;
