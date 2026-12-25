@@ -1409,8 +1409,11 @@ input[type=text], input[type=email], input[type=tel], input[type=number], input[
   right: 10px;
   top: 50%;
   transform: translateY(-50%);
-  font-size: 16px;
-  background-image: url(https://mgiwallet.com/media/5ed1f027f0396315de99e.png);
+  width: 18px;
+  height: 18px;
+  font-size: 0;
+  background: none;
+  background-image: none;
   pointer-events: none;
 }
 
@@ -3947,17 +3950,22 @@ body.C #content{
   right:10px;
   top:50%;
   transform:translateY(-50%);
-  width:30px;
-  height:30px;
-  background-image:url("https://mgiwallet.com/media/feef048c0d696d7f09633.png") !important;
-  background-repeat:no-repeat;
-  background-position:center;
-  background-size:contain;
+  width:18px;
+  height:18px;
+  background:none !important;
+  background-image:none !important;
   pointer-events:none;
   font-size:0;
   line-height:0;
 }
-#gameList .search-icon::before,
+#gameList .search-icon::before{
+  content:"" !important;
+  display:block !important;
+  width:18px !important;
+  height:18px !important;
+  margin:0 auto !important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E") center / contain no-repeat !important;
+}
 #gameList .search-icon::after{content:none !important;}
 
 #chatroom .time {
