@@ -88,7 +88,7 @@ body.C #home > .A .pinfo .links a {
 }
 
 #gameList .gamenote {
-  background-image: url(https://static.gwvkyk.com/media/3382db49f9226.png);
+  background-image: none;
   background-color: transparent !important;
   font-size: 11px;
   border: 0;
@@ -8747,4 +8747,32 @@ body.C #footer > a[href="#promotion"] > .badge {
 
 body.C #footer > a[href="#promotion"] > .badge:empty {
   display: none !important;
+}
+
+#gameList .gamenote{
+  margin:10px 6px 0;
+  padding:6px 12px;
+  border-radius:10px;
+  border:1px solid rgba(239,0,255,.45);
+  box-sizing:border-box;
+  background-image:
+    radial-gradient(140% 95% at 50% 0,rgba(255,255,255,.16) 0,rgba(255,255,255,0) 62%),
+    linear-gradient(180deg,rgba(61,2,81,.94) 0,rgba(32,2,54,.98) 62%,#200236 100%) !important;
+  background-color:#200236 !important;
+  background-repeat:no-repeat;
+  font-family:Montserrat,sans-serif;
+  font-weight:900;
+  font-size:11px;
+  letter-spacing:.3px;
+  text-transform:uppercase;
+  color:#FFFFFF;
+  text-shadow:0 1px 0 rgba(0,0,0,.55);
+  box-shadow:0 8px 18px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.10),0 0 16px rgba(239,0,255,.16);
+}
+
+#gameList .gamenote var,
+#gameList .gamenote p{
+  margin:0;
+  padding:0;
+  font-style:normal;
 }
