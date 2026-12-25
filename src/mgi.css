@@ -1100,12 +1100,9 @@ body .light-theme .current {
 }
 
 #home-game .site-tabs:before {
-  content: "";
-  border-bottom: 1px solid #EF00FF;
-  position: absolute;
-  width: 100%;
-  bottom: 1px;
-  z-index: -1;
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
 }
 
 #gameList #searchBar {
