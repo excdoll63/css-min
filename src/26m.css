@@ -2277,37 +2277,44 @@ var {
 
 #gameList .tabs {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 6px;
-  padding: 8px 6px 0;
+  flex-wrap: nowrap;
+  gap: 4px;
+  padding: 8px 34px 8px 8px;
   margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 #gameList .tabs .tab {
   float: none;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
   box-sizing: border-box;
   margin: 0;
-  padding: 10px 8px;
-  border-radius: 12px;
-  border: 2px solid transparent;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 70%) padding-box, linear-gradient(180deg, #FCF380 0%, #2D0000 100%) border-box;
-  color: #6B0103;
+  padding: 0 14px;
+  height: 34px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #FCF380;
   text-align: center;
   text-transform: uppercase;
   font-family: "Montserrat", sans-serif;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
+  line-height: 34px;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow: visible;
+  text-overflow: clip;
   cursor: pointer;
 }
 
 #gameList .tabs .tab.selected {
-  border: 2px solid transparent;
-  background: radial-gradient(140% 90% at 50% 0%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 58%) padding-box, linear-gradient(180deg, #2F0000 0%, #2D0000 100%) padding-box, linear-gradient(135deg, #FFFFFF 0%, #FCF380 28%, #DEAF1B 58%, #2D0000 100%) border-box;
-  color: #FCF380;
+  border: 0;
+  background: linear-gradient(180deg, #FFF6CF 0%, #FCF380 48%, #DEAF1B 100%);
+  color: #2D0000;
 }
 
 #gameList .games .game .btn {
@@ -2808,7 +2815,7 @@ var {
   font-weight: 800 !important;
 }
 
-#history .tabs,#downline .tabs,#gameList .tabs {
+#history .tabs,#downline .tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -2816,7 +2823,7 @@ var {
   margin: 0;
 }
 
-#history .tabs .tab,#downline .tabs .tab,#gameList .tabs .tab {
+#history .tabs .tab,#downline .tabs .tab {
   float: none;
   flex: 1;
   min-width: 0;
@@ -2836,7 +2843,7 @@ var {
   cursor: pointer;
 }
 
-#history .tabs .tab.selected,#downline .tabs .tab.selected,#gameList .tabs .tab.selected {
+#history .tabs .tab.selected,#downline .tabs .tab.selected {
   border: 2px solid transparent;
   color: #FCF380;
   background: radial-gradient(140% 90% at 50% 0%,rgba(255,255,255,.22),rgba(255,255,255,0) 58%) padding-box,linear-gradient(#2F0000,#2D0000) padding-box,linear-gradient(135deg,#fff,#FCF380 28%,#DEAF1B 58%,#2D0000) border-box;
@@ -2845,8 +2852,9 @@ var {
 }
 
 #gameList .tabs .tab {
-  flex: 1 1 calc(33.333% - 6px);
-  min-width: calc(33.333% - 6px);
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
 }
 
 #history-transaction table,#history-bet table,#downline table {
@@ -2997,7 +3005,7 @@ body .light-theme .current {
   margin: 0 8px 8px 0;
 }
 
-#downline .tabs,#gameList .tabs {
+#downline .tabs {
   display: flex;
   gap: 10px;
   padding: 8px 10px;
@@ -5534,7 +5542,6 @@ body[page="login"] #login button.btn.login:not(.active)::after {
 }
 
 body.C #downline .tabs,
-body.C #gameList .tabs,
 body.C #history .tabs {
   display: flex;
   gap: 10px;
@@ -5544,7 +5551,6 @@ body.C #history .tabs {
 }
 
 body.C #downline .tabs .tab,
-body.C #gameList .tabs .tab,
 body.C #history .tabs .tab {
   flex: 1 1 0;
   height: 36px;
@@ -5592,7 +5598,6 @@ body.C #history .tabs .tab {
 }
 
 body.C #downline .tabs .tab::before,
-body.C #gameList .tabs .tab::before,
 body.C #history .tabs .tab::before {
   content: "";
   position: absolute;
@@ -5605,7 +5610,6 @@ body.C #history .tabs .tab::before {
 }
 
 body.C #downline .tabs .tab::after,
-body.C #gameList .tabs .tab::after,
 body.C #history .tabs .tab::after {
   content: "";
   position: absolute;
@@ -5622,7 +5626,6 @@ body.C #history .tabs .tab::after {
 }
 
 body.C #downline .tabs .tab.selected,
-body.C #gameList .tabs .tab.selected,
 body.C #history .tabs .tab.selected {
   color: #FCF380;
   text-shadow: 0 1px 0 rgba(45,0,0,.75), 0 0 10px rgba(222,175,27,.18);
@@ -5644,7 +5647,6 @@ body.C #history .tabs .tab.selected {
 }
 
 body.C #downline .tabs .tab.selected::after,
-body.C #gameList .tabs .tab.selected::after,
 body.C #history .tabs .tab.selected::after {
   background: linear-gradient(90deg, rgba(252,243,128,0) 0%, rgba(252,243,128,.85) 50%, rgba(252,243,128,0) 100%);
   mix-blend-mode: screen;
@@ -5652,14 +5654,12 @@ body.C #history .tabs .tab.selected::after {
 
 @media (hover: hover) {
   body.C #downline .tabs .tab:hover,
-  body.C #gameList .tabs .tab:hover,
   body.C #history .tabs .tab:hover {
     transform: translateY(-1px) translateZ(0);
     filter: brightness(1.04) saturate(1.05);
   }
 
   body.C #downline .tabs .tab:hover::after,
-  body.C #gameList .tabs .tab:hover::after,
   body.C #history .tabs .tab:hover::after {
     opacity: .55;
     animation: m26_tab_sweep 900ms cubic-bezier(.2,.7,.2,1);
@@ -5668,20 +5668,17 @@ body.C #history .tabs .tab.selected::after {
 
 @media (hover: none) {
   body.C #downline .tabs .tab::before,
-  body.C #gameList .tabs .tab::before,
   body.C #history .tabs .tab::before {
     animation: m26_tab_pulse 3.2s ease-in-out infinite;
   }
 
   body.C #downline .tabs .tab::after,
-  body.C #gameList .tabs .tab::after,
   body.C #history .tabs .tab::after {
     opacity: .55;
     animation: m26_tab_sweep 3.4s ease-in-out infinite;
   }
 
   body.C #downline .tabs .tab.selected::after,
-  body.C #gameList .tabs .tab.selected::after,
   body.C #history .tabs .tab.selected::after {
     animation-delay: .35s;
   }
@@ -5689,10 +5686,8 @@ body.C #history .tabs .tab.selected::after {
 
 @media (prefers-reduced-motion: reduce) {
   body.C #downline .tabs .tab::before,
-  body.C #gameList .tabs .tab::before,
   body.C #history .tabs .tab::before,
   body.C #downline .tabs .tab::after,
-  body.C #gameList .tabs .tab::after,
   body.C #history .tabs .tab::after {
     animation: none !important;
     opacity: .78 !important;
@@ -9154,4 +9149,103 @@ body.C #promotion-popup .btn.claim,body.C #promotion-popup a.btn.claim,body.C #p
 #leaderboard .lb-top3 .lb-rank {
   color: #4a1c0a;
   background: linear-gradient(180deg, #ffd3a6 0%, #e8894a 52%, #b45e26 100%);
+}
+
+body.C #gameList .m26-game-tabs {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+body.C #gameList .tabs {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 34px 8px 8px;
+  margin: 0;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  background: none;
+  box-shadow: none;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+body.C #gameList .tabs::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body.C #gameList .tabs .tab {
+  float: none !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 34px;
+  margin: 0;
+  padding: 0 14px;
+  box-sizing: border-box;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: #FCF380 !important;
+  text-align: center;
+  text-transform: uppercase;
+  font: 800 13px/34px "Montserrat", sans-serif;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+  box-shadow: none !important;
+  text-shadow: none;
+  cursor: pointer;
+}
+
+body.C #gameList .tabs .tab::before,
+body.C #gameList .tabs .tab::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.C #gameList .tabs .tab.selected {
+  color: #2D0000 !important;
+  background: linear-gradient(180deg, #FFF6CF 0%, #FCF380 48%, #DEAF1B 100%) !important;
+  background-color: #FCF380 !important;
+  background-image: linear-gradient(180deg, #FFF6CF 0%, #FCF380 48%, #DEAF1B 100%) !important;
+  box-shadow: none !important;
+  text-shadow: none;
+}
+
+body.C #gameList .m26-game-tabs-next {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  z-index: 2;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: linear-gradient(90deg, rgba(45, 0, 0, 0) 0%, #2D0000 42%, #2D0000 100%);
+  color: #FCF380;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+body.C #gameList .m26-game-tabs.is-scrollable .m26-game-tabs-next {
+  display: flex;
+}
+
+body.C #gameList .m26-game-tabs.is-end .m26-game-tabs-next {
+  display: none;
 }
