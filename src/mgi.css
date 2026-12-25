@@ -657,9 +657,7 @@ body .light-theme .current {
 }
 
 #promotion .packet-group {
-  box-shadow: 0px 0px 3px #F700FD;
   margin: 4% 10px;
-  border-radius: 20px;
 }
 
 #home-balance .vc-note .range-out {
