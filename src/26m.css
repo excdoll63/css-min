@@ -4436,6 +4436,27 @@ body.C #gameList .search-icon::before{
 }
 #gameList .search-icon::after{content:none !important;}
 
+body.C #gameList #searchBar:hover,
+body.C #gameList #searchBar:focus,
+body.C #gameList #searchBar:active{
+  transform:none !important;
+  filter:none !important;
+  box-shadow:none !important;
+}
+
+body.C #gameList .tabs .tab:hover,
+body.C #gameList .tabs .tab:focus,
+body.C #gameList .tabs .tab:active{
+  transform:none !important;
+  filter:none !important;
+}
+
+body.C #gameList .tabs .tab:hover::after,
+body.C #gameList .tabs .tab:active::after{
+  opacity:0 !important;
+  animation:none !important;
+}
+
 #chatroom .time {
     width: 89px;
     height: 22px;
@@ -5666,14 +5687,12 @@ body.C #history .tabs .tab.selected::after {
 
 @media (hover: hover) {
   body.C #downline .tabs .tab:hover,
-  body.C #gameList .tabs .tab:hover,
   body.C #history .tabs .tab:hover {
     transform: translateY(-1px) translateZ(0);
     filter: brightness(1.04) saturate(1.05);
   }
 
   body.C #downline .tabs .tab:hover::after,
-  body.C #gameList .tabs .tab:hover::after,
   body.C #history .tabs .tab:hover::after {
     opacity: .55;
     animation: m26_tab_sweep 900ms cubic-bezier(.2,.7,.2,1);
