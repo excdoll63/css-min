@@ -1113,11 +1113,20 @@ body .light-theme .current {
   padding: 12px 40px 12px 12px;
   border: 1px solid #EF00FF;
   background: linear-gradient(180deg, #200236 0%, #3D0251 100%);
-  font-size: 15px;
+  font-size: 12px;
   color: #FFFFFF;
   border-radius: 0;
   font-family: "Montserrat", sans-serif;
   font-weight: 600;
+}
+
+#gameList #searchBar::placeholder,
+#gameList #searchBar::-webkit-input-placeholder {
+  color: #FFFFFF;
+  opacity: .85;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 12px !important;
 }
 
 #gameList #searchBar:hover {
@@ -3943,8 +3952,46 @@ body.C #content{
   bottom:calc(55px + env(safe-area-inset-bottom)) !important;
 }
 
-#gameList .search-wrapper{position:relative;}
-#gameList #searchBar{padding-right:44px !important;}
+#gameList .search-wrapper{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:0;
+  box-sizing:border-box;
+  width:100%;
+  margin-top:8px;
+  padding:0 6px;
+}
+#gameList .mgi-provider-name{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  height:32px;
+  padding:4px 12px;
+  border:1px solid #EF00FF;
+  border-right:0;
+  border-radius:8px 0 0 8px;
+  background:linear-gradient(180deg, #EF00FF 0%, #CB3FFF 48%, #5105A3 100%);
+  color:#FFFFFF;
+  font-family:Montserrat, "Segoe UI", sans-serif;
+  font-size:13px;
+  font-weight:800;
+  line-height:1;
+  letter-spacing:.01em;
+  white-space:nowrap;
+}
+#gameList #searchBar{
+  width:auto !important;
+  flex:1 1 auto;
+  min-width:0;
+  height:32px !important;
+  box-sizing:border-box;
+  padding:0 44px 0 12px !important;
+  border-radius:0 8px 8px 0;
+  font-size:12px !important;
+}
 #gameList .search-icon{
   position:absolute;
   right:10px;
