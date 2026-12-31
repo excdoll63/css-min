@@ -7073,7 +7073,7 @@ body #downline .light-theme span {
   --mgi-p5: #200236;
   --mgi-black: #191919;
   width: min(420px, calc(100% - 16px));
-  margin: 12px auto 24px !important;
+  margin: 96px auto 90px !important;
   padding: 16px 16px 18px !important;
   border-radius: 22px !important;
   border: 2px solid transparent !important;
@@ -7081,7 +7081,8 @@ body #downline .light-theme span {
   box-shadow: 0 18px 44px rgba(25, 25, 25, 0.22), 0 0 26px rgba(239, 0, 255, 0.12) !important;
   color: var(--mgi-black) !important;
   text-transform: none !important;
-  position: relative;
+  position: relative !important;
+  top: auto !important;
   overflow: visible;
 }
 
@@ -7292,7 +7293,7 @@ body #downline .light-theme span {
 @media (max-width: 480px) {
   #changeBank {
     width: calc(100% - 12px);
-    margin: 8px auto 16px !important;
+    margin: 96px auto 90px !important;
     padding: 14px 14px 16px !important;
     border-radius: 20px !important;
   }
