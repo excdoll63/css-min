@@ -235,33 +235,6 @@ a.btn.register.primary {
   font-size: 18px;
 }
 
-#main-language .box .item i {
-  position: absolute;
-  margin: 3px 5px;
-  font-size: 18px;
-  color: #F700FD;
-  display: none;
-}
-
-#main-language .box .item {
-  position: relative;
-  overflow: hidden;
-  padding: 15px;
-  border-bottom: 1px solid #F700FD;
-  text-align: center;
-  font-size: 18px;
-  font-weight: 700;
-  display: block;
-}
-
-#main-language .box {
-  overflow: hidden;
-  background: #000;
-  border-radius: 8px;
-  color: #fff;
-  border: 1px solid #F700FD;
-}
-
 #home-refer-share {
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
